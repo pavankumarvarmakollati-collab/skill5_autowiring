@@ -15,7 +15,7 @@ public class Student {
 
     public Student() {
         this.id = 1;
-        this.name = "Navaneeth";
+        this.name = "pavan";
         this.gender = "Male";
     }
 
